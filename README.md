@@ -36,10 +36,15 @@ Si querés probar este backend localmente, seguí estos pasos:
 1. Cloná este repositorio:
    ```bash
    git clone [https://github.com/ValentinSetti/tracker-lol-backend.git](https://github.com/ValentinSetti/tracker-lol-backend.git)
-2. Instalá las dependencias: npm install
-3. El paso de Seguridad: Vas a notar que falta un archivo. Creá un archivo llamado .env en la raíz del proyecto y agregá tu propia llave de Riot Games así:
+2. Instalá las dependencias:
+   ```bash
+    npm install
+4. El paso de Seguridad: Vas a notar que falta un archivo. Creá un archivo llamado .env en la raíz del proyecto y agregá tu propia llave de Riot Games así:
+   ```bash
     RIOT_API_KEY=tu_llave_de_desarrollador_aca
-4. Prendé el servidor: node index.js
+6. Prendé el servidor:
+   ```bash
+    node index.js
 
 El servidor va a arrancar en http://localhost:3000 y ya va a estar listo para recibir peticiones.
 
